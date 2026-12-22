@@ -30,6 +30,7 @@ nav_order: 7
 - Gaoxiang Liu (刘高翔), 2026–Present
 - Jinghui Wang (王静荟), 2026–Present
 - Keren Chen (陈科任), 2026–Present
+- Jingyi Xu (徐婧怡), 12/2026-Present, co-advised MSc students (primary and official advisor: Prof. Fang Gao)
 
 
 *(If you are a student interested in joining our research group, feel free to drop me an email!)*
